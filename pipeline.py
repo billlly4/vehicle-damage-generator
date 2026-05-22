@@ -37,6 +37,7 @@ async def run_full_pipeline(count: int, output_dir: str, csv_path: str):
         "valid_images":    [],
         "csv_path":        csv_path,
         "total_generated": 0,
+        "retry_count":     0,
         "status":          "init",
         "error":           None,
     })
@@ -116,9 +117,23 @@ def main():
     parser.add_argument("--damage",   type=str,  default="dent",         help="Damage type for --test / --preview")
     parser.add_argument("--n",        type=int,  default=3,              help="Number of previews to show")
     parser.add_argument("--hf-model", type=str,  default=None,           help="Pin a specific HuggingFace model for --test")
+    parser.add_argument("--update",   nargs=2,   metavar=("FILE", "INSTRUCTION"),
+                        help="Rewrite a knowledge file using Claude API. "
+                             "FILE: car_models | colors | scenes | angles | damage_context")
     args = parser.parse_args()
 
-    if args.preview:
+    if args.update:
+        import os
+        from knowledge_updater import update_knowledge_file
+        filename, instruction = args.update
+        api_key = os.getenv("ANTHROPIC_API_KEY", "")
+        if not api_key:
+            print("Error: ANTHROPIC_API_KEY not set in .env")
+            sys.exit(1)
+        print(f"\nAsking Claude to update [{filename}]: {instruction}\n")
+        result = update_knowledge_file(filename, instruction, api_key)
+        print(result)
+    elif args.preview:
         preview_prompts(args.preview, count=args.n)
     elif args.test:
         asyncio.run(test_generator(damage_type=args.damage, hf_model=args.hf_model))

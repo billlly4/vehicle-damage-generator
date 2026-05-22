@@ -31,9 +31,9 @@ def make_validator_node():
 
         print(f"\nValidation: {len(valid)} valid, {len(invalid)} invalid/removed")
         return {
-            "valid_images": valid,
-            "failed": state.get("failed", []) + invalid,
-            "status": "validated",
+            "valid_images": state.get("valid_images", []) + valid,
+            "failed":       invalid,
+            "status":       "validated",
         }
 
     return node

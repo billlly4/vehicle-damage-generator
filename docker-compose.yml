@@ -1,8 +1,5 @@
 services:
 
-  # ── Full pipeline run ────────────────────────────────────────────────────────
-  # Usage: docker compose run --rm pipeline
-  # Usage: docker compose run --rm pipeline python pipeline.py --count 50
   pipeline:
     build: .
     env_file: .env
@@ -11,23 +8,5 @@ services:
       - 8.8.4.4
     volumes:
       - ./output:/app/output
+      - ./data:/app/data
     command: python pipeline.py
-
-  # ── MCP server (stdio transport) ─────────────────────────────────────────────
-  # Claude Desktop config:
-  #   "car-damage-generator": {
-  #     "command": "docker",
-  #     "args": ["compose", "-f", "F:/course/AI_Picture_creator/docker-compose.yml",
-  #              "run", "--rm", "-T", "mcp"]
-  #   }
-  mcp:
-    build: .
-    env_file: .env
-    dns:
-      - 8.8.8.8
-      - 8.8.4.4
-    volumes:
-      - ./output:/app/output
-    stdin_open: true
-    tty: false
-    command: python mcp_server.py
