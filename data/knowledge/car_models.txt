@@ -1,0 +1,35 @@
+Toyota Camry sedan
+Honda Civic hatchback
+Ford F-150 pickup truck
+BMW 3 Series sedan
+Mercedes-Benz C-Class sedan
+Volkswagen Golf compact
+Audi A4 sedan
+Chevrolet Silverado heavy-duty truck
+Nissan Altima midsize sedan
+Hyundai Tucson compact SUV
+Jeep Wrangler off-road SUV
+Kia Sorento midsize SUV
+Subaru Outback all-wheel-drive wagon
+Tesla Model 3 electric sedan
+Mazda CX-5 crossover SUV
+Toyota Corolla compact sedan
+Honda CR-V family SUV
+Ford Mustang GT sports car
+Dodge Charger muscle sedan
+Volkswagen Passat family sedan
+RAM 1500 crew cab pickup truck
+Chevrolet Equinox compact crossover
+Nissan Rogue compact SUV
+Hyundai Elantra compact sedan
+Lexus RX luxury crossover
+Toyota Tacoma midsize pickup truck
+Ford Explorer three-row SUV
+Kia Telluride large SUV
+Subaru Forester compact SUV
+Honda Accord midsize sedan
+BMW X5 luxury SUV
+Audi Q5 premium SUV
+Mercedes-Benz GLE luxury SUV
+Chevrolet Malibu midsize sedan
+Toyota Highlander three-row SUV

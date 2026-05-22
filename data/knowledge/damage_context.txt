@@ -1,0 +1,51 @@
+[dent] deep crumple dent on rear quarter panel above wheel arch
+[dent] shallow circular impact dent on driver side door
+[dent] large concave dent spanning across hood center
+[dent] multiple small dents scattered across roof panel
+[dent] prominent sharp fender dent near headlight
+[dent] door edge dent from parking lot impact
+[dent] rear bumper dent with paint transfer
+[dent] deep pressure dent on trunk lid
+[dent] broad shallow dent on passenger door
+[dent] hail damage cluster of small round dents on hood
+[scratch] long deep keyed scratch running full length of door panel
+[scratch] surface paint scratch on front bumper from parking
+[scratch] deep gouge mark from side collision leaving bare metal
+[scratch] multiple parallel scratches from bush or vegetation contact
+[scratch] fresh scrape mark on rear bumper corner
+[scratch] white paint transfer scratch on dark panel
+[scratch] horizontal scratch across door sill area
+[scratch] circular scratch pattern near door handle
+[scratch] thin hairline scratches across hood paint
+[scratch] deep scratch exposing primer and metal on fender
+[crack] hairline crack running diagonally across windshield
+[crack] large spider-web radial crack on rear windshield
+[crack] stress fracture crack in front bumper plastic
+[crack] cracked side mirror housing with pieces intact
+[crack] impact crack spreading from corner of windshield
+[crack] longitudinal crack along bumper seam
+[crack] multiple cracks converging from impact point on hood
+[crack] cracked A-pillar trim piece
+[glass_shatter] completely shattered driver side window with glass fragments
+[glass_shatter] spider-webbed cracked windshield from rock impact
+[glass_shatter] broken rear windshield with large missing section
+[glass_shatter] shattered passenger window glass fallen inside car
+[glass_shatter] broken quarter window with jagged edges remaining
+[glass_shatter] windshield with multiple cracks radiating from center
+[glass_shatter] rear window completely broken out from impact
+[lamp_broken] cracked headlight lens with yellow internal damage
+[lamp_broken] completely shattered front headlight assembly
+[lamp_broken] broken tail light cluster with missing red lens piece
+[lamp_broken] cracked turn signal indicator cover
+[lamp_broken] smashed fog light housing below bumper
+[lamp_broken] headlight unit with broken housing and bent mounting
+[lamp_broken] shattered reverse light with exposed wiring
+[lamp_broken] cracked daytime running light strip
+[tire_flat] completely deflated flat tire resting on rim
+[tire_flat] tire with visible large sidewall bulge and damage
+[tire_flat] flat tire with nail visibly embedded in tread
+[tire_flat] severely underinflated tire with sidewall deformation
+[tire_flat] blowout tire with torn sidewall hanging loose
+[tire_flat] flat tire with wheel rim touching asphalt
+[tire_flat] punctured tire with visible tear in tread area
+[tire_flat] slowly leaking flat tire visibly lower than others
